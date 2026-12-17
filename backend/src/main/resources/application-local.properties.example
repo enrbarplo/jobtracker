@@ -1,0 +1,2 @@
+spring.datasource.username=jobtracker
+spring.datasource.password=your_password
